@@ -1,0 +1,20 @@
+{
+  "host": "192.0.2.10",
+  "port": 22,
+  "host_key_sha256": "",
+  "user": "your-username",
+  "asset": "192.0.2.20",
+  "expected_prompt": "[root@",
+  "login_steps": [
+    { "send": "/", "wait_for": "apply filter", "timeout": 10 },
+    { "send": "${asset}", "wait_for": "apply filter", "timeout": 10 },
+    { "send": "\\r", "wait_for": "Accounts for", "timeout": 10 },
+    { "send": "\\r", "wait_for": "${expected_prompt}", "timeout": 25 }
+  ],
+  "keepalive_interval_seconds": 60,
+  "code_timeout_seconds": 1700,
+  "lock_stale_seconds": 180,
+  "supervisor_stale_seconds": 120,
+  "relaunch_backoff_seconds": 300,
+  "task_name": "Bastion-Keepalive"
+}

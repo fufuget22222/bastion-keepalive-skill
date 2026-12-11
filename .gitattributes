@@ -1,0 +1,7 @@
+# Keep the repo LF-clean regardless of the Windows checkout setting.
+* text=auto eol=lf
+
+# PowerShell scripts are authored for Windows; keep CRLF on checkout.
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf

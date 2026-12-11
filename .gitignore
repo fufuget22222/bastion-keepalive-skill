@@ -1,0 +1,25 @@
+# credentials and per-machine config — never commit
+bh-pass.txt
+bh-config.json
+
+# runtime state
+sms-code.txt
+bh-session.lock
+bh-supervisor.pid
+bh-pause.flag
+bh-cmd.txt
+bh-out.txt
+bh-session.log
+logs/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
